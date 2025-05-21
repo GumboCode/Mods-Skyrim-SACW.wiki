@@ -40,7 +40,7 @@ This quest is responsible for registering the MCM, it’s where everything happe
 
 The reason for the 10M carry weight limit is because testing has shown that numbers as high as ~100M start to cause issues with other carry weight modifiers. The [Extra Pockets](https://elderscrolls.fandom.com/wiki/Perks_(Skyrim)#Pickpocket) perk carry weight bonus will start to deteriorate, the only known fix for this is to remove and reapply the perk.
 
-According to the wiki:
+According to the [wiki](https://ck.uesp.net/wiki/Global):
 >The technical implementation of floating-point numbers means that they are inaccurate at very large or very small values.
 
 Testing has also shown that negative values will reduce other carry weight bonuses, but it will not reduce the player’s base carry weight.
