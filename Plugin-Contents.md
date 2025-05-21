@@ -20,12 +20,7 @@ Here is a list of the contents within the Elders Scrolls plugin file, along with
 ### GM_SACW_AddCarryWeight_G
 <sup>Form IDs: (ESP = 00AA80) | (ESL = 001)</sup>
 
-This global variable stores the value of the magnitude used by the [GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc) script attached to the [GM_SACW_AddCarryWeight_Q](#gm_sacw_addcarryweight_q) quest, it helps to ensure the MCM can track how much extra carry weight is applied. 
-
-According to the wiki:
->The technical implementation of floating-point numbers means that they are inaccurate at very large or very small values.
-
-This is the reason for the 10M carry weight limit, testing has shown that numbers as high as ~100M start to cause issues with other carry weight modifiers. The [Extra Pockets](https://elderscrolls.fandom.com/wiki/Perks_(Skyrim)#Pickpocket) perk carry weight bonus will start to deteriorate, the only known fix for this is to remove and reapply the perk.
+This global variable stores the value of the magnitude used by the [GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc) script attached to the [GM_SACW_AddCarryWeight_Q](#gm_sacw_addcarryweight_q) quest, it helps to ensure the MCM can track how much extra carry weight is applied.
 
 ## Magic Effects
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Magic_Effect)</sup>
@@ -42,6 +37,13 @@ This magic effect is used to apply the modified carry weight, it is responsible 
 <sup>Form IDs: (ESP = 00FBFC) | (ESL = 004) Scripts: ([GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc))</sup>
 
 This quest is responsible for registering the MCM, it’s where everything happens. It gives the player the settings to choose from, and depending on the value the player inputs, it will set the [GM_SACW_AddCarryWeight_G](#gm_sacw_addcarryweight_g) global to that value. It will then cast the spell using the global for its magnitude; this can only be achieved with SKSE functions. If the player decides he doesn’t want to utilize the bonus weight, setting the value to 0 will instead remove the effect entirely. This helps to ensure the mod will clean up after itself, instead of leaving unused effects on the player.
+
+The reason for the 10M carry weight limit is because testing has shown that numbers as high as ~100M start to cause issues with other carry weight modifiers. The [Extra Pockets](https://elderscrolls.fandom.com/wiki/Perks_(Skyrim)#Pickpocket) perk carry weight bonus will start to deteriorate, the only known fix for this is to remove and reapply the perk.
+
+According to the wiki:
+>The technical implementation of floating-point numbers means that they are inaccurate at very large or very small values.
+
+Testing has also shown that negative values will reduce other carry weight bonuses, but it will not reduce the player’s base carry weight.
 
 ## Spells
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Spell)</sup>
