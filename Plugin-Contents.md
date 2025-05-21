@@ -6,9 +6,13 @@ Here is a list of the contents within the Elders Scrolls plugin file, along with
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Category:Object_Classes)</sup>
 
 * [Globals](#globals)
+     * [GM_SACW_AddCarryWeight_G](#gm_sacw_addcarryweight_g)
 * [Magic Effects](#magic-effects)
+     * [GM_SACW_AddCarryWeight_ME](#gm_sacw_addcarryweight_me)
 * [Quests](#quests)
+     * [GM_SACW_AddCarryWeight_Q](#gm_sacw_addcarryweight_q)
 * [Spells](#spells)
+     * [GM_SACW_AddCarryWeight_S](#gm_sacw_addcarryweight_s)
 
 ## Globals
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Global)</sup>
@@ -45,4 +49,4 @@ This quest is responsible for registering the MCM, it’s where everything happe
 ### GM_SACW_AddCarryWeight_S
 <sup>Form IDs: (ESP = 00AA7D) | (ESL = 003)</sup>
 
-This spell is what is actually added to the player, it has the [AGM_SACW_AddCarryWeight_ME](#gm_sacw_addcarryweight_me) magic effect assigned to its effects index with a starting magnitude of 0. The magnitude is controlled by [GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc) script, and it is modified temporarily during the game’s run time. Once the effect is applied to the player, whatever its magnitude was at the time will remain, but the magnitude set on the spell itself will reset. Read the [SetNthEffectMagnitude](https://ck.uesp.net/wiki/SetNthEffectMagnitude_-_Spell) wiki for more information.
+This spell is what is actually added to the player, it has the [GM_SACW_AddCarryWeight_ME](#gm_sacw_addcarryweight_me) magic effect assigned to its effects index with a starting magnitude of 0. The magnitude is controlled by [GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc) script, and it is modified temporarily during the game’s run time. Once the effect is applied to the player, whatever its magnitude was at the time will remain, but the magnitude set on the spell itself will reset. Read the [SetNthEffectMagnitude](https://ck.uesp.net/wiki/SetNthEffectMagnitude_-_Spell) wiki for more information.
