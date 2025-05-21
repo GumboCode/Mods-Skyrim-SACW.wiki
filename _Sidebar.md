@@ -1,8 +1,8 @@
-* Globals
+* [Globals](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#globals)
      * [GM_SACW_AddCarryWeight_G](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#gm_sacw_addcarryweight_g)
-* Magic Effects
+* [Magic Effects](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#magic-effects)
      * [GM_SACW_AddCarryWeight_ME](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#gm_sacw_addcarryweight_me)
-* Quests
+* [Quests](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#quests)
      * [GM_SACW_AddCarryWeight_Q](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#gm_sacw_addcarryweight_q)
-* Spells
+* [Spells](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#spells)
      * [GM_SACW_AddCarryWeight_S](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#gm_sacw_addcarryweight_s)
