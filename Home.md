@@ -4,4 +4,4 @@ This wiki is designed to provide more technical information about the mod, inclu
 
 ## Technical Info
 
-[Plugin Contents](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents)
+* [Plugin Contents](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents)
