@@ -1,3 +1,4 @@
+* [Home](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki)
 * [Globals](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#globals)
      * [GM_SACW_AddCarryWeight_G](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#gm_sacw_addcarryweight_g)
 * [Magic Effects](https://github.com/GumboCode/Mods-Skyrim-SACW/wiki/Plugin-Contents#magic-effects)
