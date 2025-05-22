@@ -28,7 +28,7 @@ This global variable stores the value of the magnitude used by the [GM_SACW_SKSE
 ### GM_SACW_AddCarryWeight_ME
 <sup>Form IDs: (ESP = 00AA7F) | (ESL = 002)</sup>
 
-This magic effect is used to apply the modified carry weight, it is responsible for targeting the carry weight actor value by having it assigned to one of associated items. It will not show up in the player’s active effects menu in game, as it's already shown inside the MCM.
+This magic effect is used to apply the modified carry weight, it is responsible for targeting the carry weight actor value by having it assigned to one of the associated items. It will not show up in the player’s active effects menu in game, as it's already shown inside the MCM.
 
 ## Quests
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Category:Quests)</sup>
