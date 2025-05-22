@@ -17,7 +17,7 @@ Here is a list of the contents within the Elders Scrolls plugin file, along with
 ## Globals
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Global)</sup>
 
-### GM_SACW_AddCarryWeight_G
+### *GM_SACW_AddCarryWeight_G*
 <sup>Form IDs: (ESP = 00AA80) | (ESL = 001)</sup>
 
 This global variable stores the value of the magnitude used by the [GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc) script attached to the [GM_SACW_AddCarryWeight_Q](#gm_sacw_addcarryweight_q) quest, it helps to ensure the MCM can track how much extra carry weight is applied.
@@ -25,7 +25,7 @@ This global variable stores the value of the magnitude used by the [GM_SACW_SKSE
 ## Magic Effects
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Magic_Effect)</sup>
 
-### GM_SACW_AddCarryWeight_ME
+### *GM_SACW_AddCarryWeight_ME*
 <sup>Form IDs: (ESP = 00AA7F) | (ESL = 002)</sup>
 
 This magic effect is used to apply the modified carry weight, it is responsible for targeting the carry weight actor value by having it assigned to one of the associated items. It will not show up in the player’s active effects menu in game, as it's already shown inside the MCM.
@@ -33,7 +33,7 @@ This magic effect is used to apply the modified carry weight, it is responsible 
 ## Quests
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Category:Quests)</sup>
 
-### GM_SACW_AddCarryWeight_Q
+### *GM_SACW_AddCarryWeight_Q*
 <sup>Form IDs: (ESP = 00FBFC) | (ESL = 004) Scripts: ([GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc))</sup>
 
 This quest is responsible for registering the MCM, it’s where everything happens. It gives the player the settings to choose from, and depending on the value the player inputs, it will set the [GM_SACW_AddCarryWeight_G](#gm_sacw_addcarryweight_g) global to that value. It will then cast the spell using the global for its magnitude; this can only be achieved with SKSE functions. If the player decides he doesn’t want to utilize the bonus weight, setting the value to 0 will instead remove the effect entirely. This helps to ensure the mod will clean up after itself, instead of leaving unused effects on the player.
@@ -48,7 +48,7 @@ Testing has also shown that negative values will reduce other carry weight bonus
 ## Spells
 <sup>[Creation Kit Wiki](https://ck.uesp.net/wiki/Spell)</sup>
 
-### GM_SACW_AddCarryWeight_S
+### *GM_SACW_AddCarryWeight_S*
 <sup>Form IDs: (ESP = 00AA7D) | (ESL = 003)</sup>
 
 This spell is what actually gets added to the player, it has the [GM_SACW_AddCarryWeight_ME](#gm_sacw_addcarryweight_me) magic effect assigned to its effects index with a starting magnitude of 0. The magnitude is controlled by [GM_SACW_SKSE_MCM_Settings](https://github.com/GumboCode/Mods-Skyrim-SACW/blob/main/Source/Scripts/GM_SACW_SKSE_MCM_Settings.psc) script, and it is modified temporarily during the game’s run time. Once the effect is applied to the player, whatever its magnitude was at the time will remain, but the magnitude set on the spell itself will reset. Read the [SetNthEffectMagnitude](https://ck.uesp.net/wiki/SetNthEffectMagnitude_-_Spell) wiki page for more information.
